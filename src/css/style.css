@@ -1,0 +1,25 @@
+body{
+    background-color: lightskyblue;
+    color: white;
+}
+header {
+    background-color: lightsteelblue;
+    padding: 20px;
+    text-align: center;
+}
+
+span {
+    color: yellow;
+}
+
+ul li a{
+    color: yellow;
+}
+
+button {
+    background-color: lightskyblue;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
